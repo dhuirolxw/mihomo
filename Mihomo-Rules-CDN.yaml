@@ -819,26 +819,17 @@ proxy-groups:
     name: YouTube
     type: fallback
     proxies:
-      - 'YouTube-AUTO'
-      - 'Gemini'
       - 'AUTO'
-      - 'HK-AUTO'
-      - 'JP-AUTO'
-      - 'US-AUTO'
-      - 'TW-AUTO'
-      - 'SG-AUTO'
+      - 'YouTube-AUTO'
     url: https://www.gstatic.com/generate_204
     interval: 300
   - icon: https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/x.png
     name: Twitter
     type: fallback
     proxies:
-      - 'Cloudflare'
-      - 'AI'
-      - 'OpenAI'
+      - 'AUTO'
       - 'PROXY'
       - 'MANUAL'
-      - 'AUTO'
     url: 'https://cp.cloudflare.com/generate_204'
     interval: 300
   - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Cloudflare.png
@@ -871,11 +862,6 @@ proxy-groups:
     name: Spotify
     type: select
     proxies:
-      - 'US-AUTO'
-      - 'HK-AUTO'
-      - 'JP-AUTO'
-      - 'TW-AUTO'
-      - 'SG-AUTO'
       - 'PROXY'
       - 'AUTO'
       - 'DIRECT'
@@ -884,21 +870,17 @@ proxy-groups:
     type: fallback
     proxies:
       - 'PROXY'
-      - 'Cloudflare'
       - 'AUTO'
-      - 'HK-AUTO'
       - 'JP-AUTO'
       - 'US-AUTO'
       - 'TW-AUTO'
       - 'SG-AUTO'
-      - 'MANUAL'
   - icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Netflix.png
     name: Netflix
     type: select
     proxies:
       - 'Netflix-AUTO'
       - 'PROXY'
-      - 'Cloudflare'
       - 'AUTO'
       - 'HK-AUTO'
       - 'JP-AUTO'
