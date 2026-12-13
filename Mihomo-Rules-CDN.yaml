@@ -808,11 +808,6 @@ proxy-groups:
       - 'Gemini'
       - 'YouTube'
       - 'AUTO'
-      - 'HK-AUTO'
-      - 'JP-AUTO'
-      - 'US-AUTO'
-      - 'TW-AUTO'
-      - 'SG-AUTO'
     url: https://www.gstatic.com/generate_204
     interval: 300
   - icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
