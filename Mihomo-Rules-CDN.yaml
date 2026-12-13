@@ -1216,6 +1216,7 @@ proxy-groups:
 rules:
   # 域名/URL 规则优先
   - 'GEOSITE,private,DIRECT'
+  - 'DOMAIN-SUFFIX,re0.me,CF-AUTO'
   - 'GEOIP,private,DIRECT'
   - 'GEOSITE,category-ads-all,REJECT'
   - 'RULE-SET,apple-intelligence,Apple-Intl'
